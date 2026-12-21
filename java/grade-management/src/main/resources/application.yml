@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: grade-management
+  mongodb:
+    uri: ${dbUrl}
+  data:
+    mongodb:
+      auto-index-creation: true

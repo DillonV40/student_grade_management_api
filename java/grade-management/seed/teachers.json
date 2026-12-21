@@ -1,0 +1,12 @@
+[
+  {"institutionID": "T001", "firstName": "Maya", "lastName": "Patel", "courses": ["CS101", "CS201"]},
+  {"institutionID": "T002", "firstName": "Julian", "lastName": "Brooks", "courses": ["MATH101", "MATH201"]},
+  {"institutionID": "T003", "firstName": "Elena", "lastName": "Ruiz", "courses": ["ENG101", "ENG202"]},
+  {"institutionID": "T004", "firstName": "Marcus", "lastName": "Chen", "courses": ["PHYS101", "PHYS201"]},
+  {"institutionID": "T005", "firstName": "Avery", "lastName": "Morgan", "courses": ["HIST101", "HIST210"]},
+  {"institutionID": "T006", "firstName": "Nadia", "lastName": "Hassan", "courses": ["CHEM101", "CHEM202"]},
+  {"institutionID": "T007", "firstName": "Daniel", "lastName": "Kim", "courses": ["BIO101", "BIO220"]},
+  {"institutionID": "T008", "firstName": "Simone", "lastName": "Davis", "courses": ["PSYC101", "PSYC205"]},
+  {"institutionID": "T009", "firstName": "Owen", "lastName": "Murphy", "courses": ["ECON101", "ECON202"]},
+  {"institutionID": "T010", "firstName": "Lucia", "lastName": "Torres", "courses": ["SPAN101", "SPAN102"]}
+]
