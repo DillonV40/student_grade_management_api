@@ -1,112 +1,30 @@
 [
   {
-    "institutionID": "S001",
+    "institutionId": "S001",
     "firstName": "Lena",
     "lastName": "Ortiz",
-    "courses": [
-      "CS101",
-      "MATH201",
-      "HIST101",
-      "PSYC205"
-    ]
+    "enrolled": true,
+    "courses": ["CS101", "MATH201", "ENG101"]
   },
   {
-    "institutionID": "S002",
+    "institutionId": "S002",
     "firstName": "Caleb",
     "lastName": "Reed",
-    "courses": [
-      "MATH101",
-      "ENG202",
-      "CHEM101",
-      "ECON202"
-    ]
+    "enrolled": true,
+    "courses": ["CS101", "MATH101", "ENG202"]
   },
   {
-    "institutionID": "S003",
+    "institutionId": "S003",
     "firstName": "Zoe",
     "lastName": "Nguyen",
-    "courses": [
-      "ENG101",
-      "PHYS201",
-      "BIO101",
-      "SPAN102"
-    ]
+    "enrolled": true,
+    "courses": ["CS201", "MATH201", "ENG101"]
   },
   {
-    "institutionID": "S004",
+    "institutionId": "S004",
     "firstName": "Jonah",
     "lastName": "Ellis",
-    "courses": [
-      "PHYS101",
-      "HIST210",
-      "PSYC101",
-      "CS201"
-    ]
-  },
-  {
-    "institutionID": "S005",
-    "firstName": "Priya",
-    "lastName": "Shah",
-    "courses": [
-      "HIST101",
-      "CHEM202",
-      "ECON101",
-      "MATH201"
-    ]
-  },
-  {
-    "institutionID": "S006",
-    "firstName": "Miles",
-    "lastName": "Carter",
-    "courses": [
-      "CHEM101",
-      "BIO220",
-      "SPAN101",
-      "ENG202"
-    ]
-  },
-  {
-    "institutionID": "S007",
-    "firstName": "Amara",
-    "lastName": "Okafor",
-    "courses": [
-      "BIO101",
-      "PSYC205",
-      "CS101",
-      "PHYS201"
-    ]
-  },
-  {
-    "institutionID": "S008",
-    "firstName": "Theo",
-    "lastName": "Garcia",
-    "courses": [
-      "PSYC101",
-      "ECON202",
-      "MATH101",
-      "HIST210"
-    ]
-  },
-  {
-    "institutionID": "S009",
-    "firstName": "Nora",
-    "lastName": "Bell",
-    "courses": [
-      "ECON101",
-      "SPAN102",
-      "ENG101",
-      "CHEM202"
-    ]
-  },
-  {
-    "institutionID": "S010",
-    "firstName": "Eli",
-    "lastName": "Park",
-    "courses": [
-      "SPAN101",
-      "CS201",
-      "PHYS101",
-      "BIO220"
-    ]
+    "enrolled": false,
+    "courses": ["CS101", "MATH101"]
   }
 ]
