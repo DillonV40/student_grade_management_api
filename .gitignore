@@ -1,0 +1,318 @@
+# ==========================================
+# Operating System Files
+# ==========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+*~
+
+
+# ==========================================
+# IntelliJ IDEA / JetBrains
+# ==========================================
+
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+
+
+# ==========================================
+# Visual Studio Code
+# ==========================================
+
+.vscode/
+*.code-workspace
+
+
+# ==========================================
+# Eclipse / Spring Tool Suite
+# ==========================================
+
+.classpath
+.project
+.settings/
+.apt_generated/
+.factorypath
+.springBeans
+.sts4-cache/
+.metadata/
+
+
+# ==========================================
+# NetBeans
+# ==========================================
+
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+
+# ==========================================
+# Java
+# ==========================================
+
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.hprof
+hs_err_pid*
+replay_pid*
+
+
+# ==========================================
+# Maven
+# ==========================================
+
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+.m2/
+
+# Keep Maven wrapper configuration
+!**/.mvn/wrapper/maven-wrapper.properties
+!**/mvnw
+!**/mvnw.cmd
+
+
+# ==========================================
+# Gradle
+# ==========================================
+
+.gradle/
+build/
+!**/gradle/wrapper/gradle-wrapper.jar
+
+
+# ==========================================
+# Spring Boot
+# ==========================================
+
+HELP.md
+.spring-boot-devtools.properties
+
+# Local configuration containing credentials
+application-local.properties
+application-local.yml
+application-local.yaml
+application-secrets.properties
+application-secrets.yml
+application-secrets.yaml
+
+# Keep shared application configuration
+!application.properties
+!application.yml
+!application.yaml
+
+
+# ==========================================
+# Environment Variables and Secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+
+*.env
+!example.env
+
+.envrc
+secrets/
+credentials/
+
+credentials.json
+secrets.json
+secrets.yml
+secrets.yaml
+service-account*.json
+
+
+# ==========================================
+# Certificates and Private Keys
+# ==========================================
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+
+
+# ==========================================
+# Logs
+# ==========================================
+
+logs/
+*.log
+*.log.*
+*.pid
+*.pid.lock
+
+
+# ==========================================
+# Testing and Code Coverage
+# ==========================================
+
+coverage/
+jacoco.exec
+jacoco-it.exec
+*.exec
+*.coverage
+test-output/
+surefire-reports/
+failsafe-reports/
+allure-results/
+allure-report/
+
+
+# ==========================================
+# C / C++ Compiled Files
+# ==========================================
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Compiled libraries
+*.a
+*.lib
+*.la
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+a.out
+
+# Debugging symbols
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Dependency files
+*.d
+
+# Coverage files
+*.gcda
+*.gcno
+*.gcov
+
+# Core dumps
+core
+core.*
+*.core
+
+
+# ==========================================
+# CMake
+# ==========================================
+
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+_deps/
+CMakeUserPresets.json
+
+
+# ==========================================
+# Database and Local Storage
+# ==========================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# MongoDB local storage and backups
+mongodb-data/
+mongo-data/
+mongodump/
+dump/
+*.bson
+
+# Keep intentional seed data
+!**/seed/
+!**/seed/*.json
+
+
+# ==========================================
+# Docker Local Configuration
+# ==========================================
+
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+
+# ==========================================
+# Temporary and Backup Files
+# ==========================================
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+*.orig
+*.rej
+*.cache
+
+.cache/
+tmp/
+temp/
